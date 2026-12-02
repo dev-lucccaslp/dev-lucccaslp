@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:7F00FF,50:A855F7,100:00D4FF&text=Lucas%20Pacheco&fontColor=ffffff&fontSize=64&fontAlignY=36&animation=twinkling&desc=AI%20Automation%20Specialist%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=60&descSize=20" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:7F00FF,50:A855F7,100:00D4FF&text=Lucas%20Lessa%20Pacheco&fontColor=ffffff&fontSize=64&fontAlignY=36&animation=twinkling&desc=AI%20Automation%20Specialist%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=60&descSize=20" />
 </p>
 
 <p align="center">
